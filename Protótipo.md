@@ -1,0 +1,1 @@
+Protótipos das telas do software:
