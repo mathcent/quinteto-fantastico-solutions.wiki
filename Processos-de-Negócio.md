@@ -1,1 +1,1 @@
-Representação do fluxograma do processo de negócios:
+Representação do diagrama de processos de negócio:
