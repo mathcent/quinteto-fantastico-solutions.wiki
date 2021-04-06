@@ -1,4 +1,4 @@
-Protótipos das telas do usuário do software:
+## Protótipos das telas do usuário do software:
 
 ![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/user-proto1.png)
 ![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/user-proto2.png)
@@ -6,7 +6,9 @@ Protótipos das telas do usuário do software:
 
 Link do protótipo no Marvelapp: https://marvelapp.com/prototype/c5cc0d3
 
-Protótipos das telas dos funcionários:
+***
+
+## Protótipos das telas dos funcionários:
 
 ![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/func-proto1.png)
 ![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/func-proto2.png)
