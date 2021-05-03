@@ -1,1 +1,1 @@
-file:///C:/Users/User/Downloads/Domain%20model.png
+![](file:///C:/Users/User/Downloads/Domain%20model.png)
