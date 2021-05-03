@@ -1,1 +1,1 @@
-![](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1#G156UDGNrrTWOZORCEymI-bYgwACBOdqVO)
+![](blob:https://web.whatsapp.com/4fb699ed-dc5e-46e2-8cdb-dfbee611d562)
