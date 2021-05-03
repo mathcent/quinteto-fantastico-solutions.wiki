@@ -1,1 +1,1 @@
-![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/Domain%20model.png?raw=true)
+![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/Domain%20model%20.png?raw=true)
