@@ -1,1 +1,1 @@
-teste
+![](https://github.com/mathcent/quinteto-fantastico-solutions/blob/main/wiki-images/Domain%20model.png?raw=true)
